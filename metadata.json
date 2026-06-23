@@ -1,0 +1,6 @@
+{
+  "name": "Viaco",
+  "description": "Tu copiloto urbano para patinetas eléctricas en Bogotá, con navegación especializada por ciclorutas, alertas de seguridad y red social de movilidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
